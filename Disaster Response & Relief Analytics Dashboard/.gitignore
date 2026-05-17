@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.venv/
+
+# Environment files (never commit real secrets)
+backend/.env
+frontend/.env
+
+# Database (use a managed DB service in production, not a local file)
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+
+# Frontend specifics
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
